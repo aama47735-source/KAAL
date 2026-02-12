@@ -224,7 +224,9 @@ The app will be available at `http://localhost:5173`
 ## 📸 Screenshots
 
 ### 🏠 Premium Dashboard
-![Dashboard Screenshot](https://via.placeholder.com/1200x675/F8F9FA/111827?text=Dashboard+Screenshot)
+![Dashboard Sc<img width="1918" height="909" alt="Screenshot 2026-02-12 152521" src="https://github.com/user-attachments/assets/3ebb7bc3-81d0-4692-a3dc-3da156ddbd19" />
+<img width="1918" height="909" alt="Screenshot 2026-02-12 152521" src="https://github.com/user-attachments/assets/3ebb7bc3-81d0-4692-a3dc-3da156ddbd19" />
+reenshot](https://via.placeholder.com/1200x675/F8F9FA/111827?text=Dashboard+Screenshot)
 *Main dashboard with focus metrics, task overview, and AI insights*
 
 ### ✅ Task Management
